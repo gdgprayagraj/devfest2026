@@ -311,10 +311,10 @@ export default function AgendaPage() {
                     </svg>
                   </span>
                   {" "}
-                  <span className="mono">{"GDE · AI & Cloud"}</span>
-                  <h3>Anubhav Singh</h3>
-                  <p>Gemini CLI, Model Context Protocol (MCP) servers, and scalable cloud architectures.</p>
-                  <span className="slot-card__foot">{"Session 2 & Workshop"}</span>
+                  <span className="mono">GDE · Payments &amp; WTM</span>
+                  <h3>Namrata More</h3>
+                  <p>Google Developer Expert for Payments, Women Techmakers Ambassador, and Product Manager at OneCard.</p>
+                  <span className="slot-card__foot">Speaker · DevFest ’26</span>
                 </article>
                 <article className="slot-card slot-card--offset">
                   <span className="slot-card__plus">
@@ -323,10 +323,10 @@ export default function AgendaPage() {
                     </svg>
                   </span>
                   {" "}
-                  <span className="mono">GDE · Machine Learning</span>
-                  <h3>Nitin Tiwari</h3>
-                  <p>Generative AI, multimodal pipelines with Gemini 2.0 Flash, and Veo 3 visual generation.</p>
-                  <span className="slot-card__foot">Session 4</span>
+                  <span className="mono">GDE · Firebase &amp; Web</span>
+                  <h3>Vrijraj Singh</h3>
+                  <p>Tech Lead and Google Developer Expert for Firebase &amp; Web from GDG Jalandhar.</p>
+                  <span className="slot-card__foot">Speaker · DevFest ’26</span>
                 </article>
                 <article className="slot-card">
                   <span className="slot-card__plus">
@@ -335,10 +335,10 @@ export default function AgendaPage() {
                     </svg>
                   </span>
                   {" "}
-                  <span className="mono">Open Source</span>
-                  <h3>Praveen Das</h3>
-                  <p>Lead Partnership Manager South Asia at Wikimedia Foundation — empowering open source developers.</p>
-                  <span className="slot-card__foot">Session 1</span>
+                  <span className="mono">Zelar · Data Science</span>
+                  <h3>Nitin Tiwari</h3>
+                  <p>Lead Data Scientist at Zelar and Google Developer Expert in Machine Learning.</p>
+                  <span className="slot-card__foot">Speaker · DevFest ’26</span>
                 </article>
               </div>
             </div>
@@ -348,64 +348,88 @@ export default function AgendaPage() {
                   Featured{" "}
                   <em>Speakers.</em>
                 </h3>
-                <span className="speaker-wall__badge">Line-up dropping soon</span>
+                <span className="speaker-wall__badge">2026 Line-up</span>
               </div>
               <div className="speaker-wall__grid">
                 <article className="speaker-card speaker-card--blue tilt" data-reveal="">
                   <div className="speaker-card__top">
-                    <svg className="av" viewBox="0 0 100 100" aria-hidden="true">
-                      <use href="#av-base" />
-                      <use href="#av-h1" />
-                    </svg>
-                    {" "}
-                    <span className="speaker-card__track">{"AI & Cloud"}</span>
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/Namrata_More_Xd6Ag2Q.webp" alt="Namrata More" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">GDE · WTM</span>
                   </div>
-                  <h4>Anubhav Singh</h4>
-                  <p className="speaker-card__role">{"GDE AI & Cloud · Tech Lead"}</p>
-                  <p className="speaker-card__talk">“Exploring the Power of Gemini CLI with MCP Server”</p>
-                  <span className="speaker-card__foot">Talk + Hands-on Lab</span>
+                  <h4>Namrata More</h4>
+                  <p className="speaker-card__role">GDE for Payments &amp; WTM Ambassador · Product Manager, OneCard</p>
                 </article>
                 <article className="speaker-card speaker-card--green tilt" data-reveal="" style={{ "--d": "70ms" }}>
                   <div className="speaker-card__top">
-                    <svg className="av" viewBox="0 0 100 100" aria-hidden="true">
-                      <use href="#av-base" />
-                      <use href="#av-h3" />
-                    </svg>
-                    {" "}
-                    <span className="speaker-card__track">ML / GenAI</span>
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/WhatsApp Image 2026-03-28 at 11.14.17_jbQ2uQi.webp" alt="Saurabh Mishra" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">Speaker</span>
                   </div>
-                  <h4>Nitin Tiwari</h4>
-                  <p className="speaker-card__role">GDE Machine Learning</p>
-                  <p className="speaker-card__talk">{"“Sketch to Runway With Gemini 2.0 Flash & Veo 3”"}</p>
-                  <span className="speaker-card__foot">Keynote Talk · 30 min</span>
+                  <h4>Saurabh Mishra</h4>
+                  <p className="speaker-card__role">DevFest Prayagraj 2026 Speaker</p>
                 </article>
                 <article className="speaker-card speaker-card--yellow tilt" data-reveal="" style={{ "--d": "140ms" }}>
                   <div className="speaker-card__top">
-                    <svg className="av" viewBox="0 0 100 100" aria-hidden="true">
-                      <use href="#av-base" />
-                      <use href="#av-h2" />
-                    </svg>
-                    {" "}
-                    <span className="speaker-card__track">Android</span>
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/blob_9S0HREo.webp" alt="Srushti Raybhoge" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">Firebase</span>
                   </div>
-                  <h4>Pankaj Rai</h4>
-                  <p className="speaker-card__role">{"GDE for Android & Firebase"}</p>
-                  <p className="speaker-card__talk">{"“ADK & Developer Productivity with Firebase Tools”"}</p>
-                  <span className="speaker-card__foot">Talk + Workshop</span>
+                  <h4>Srushti Raybhoge</h4>
+                  <p className="speaker-card__role">Google Developer Expert in Firebase</p>
                 </article>
                 <article className="speaker-card speaker-card--red tilt" data-reveal="" style={{ "--d": "210ms" }}>
                   <div className="speaker-card__top">
-                    <svg className="av" viewBox="0 0 100 100" aria-hidden="true">
-                      <use href="#av-base" />
-                      <use href="#av-h4" />
-                    </svg>
-                    {" "}
-                    <span className="speaker-card__track">Open Source</span>
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/blob_UswuBWw.webp" alt="Pankaj Rai" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">Cloud AI · Firebase</span>
                   </div>
-                  <h4>Praveen Das</h4>
-                  <p className="speaker-card__role">Lead Partnership Mgr · Wikimedia</p>
-                  <p className="speaker-card__talk">“Empowering Developers through Open Source Contributions”</p>
-                  <span className="speaker-card__foot">Keynote Session</span>
+                  <h4>Pankaj Rai</h4>
+                  <p className="speaker-card__role">Google Developer Expert · Cloud AI, Firebase, Android</p>
+                </article>
+                <article className="speaker-card speaker-card--blue tilt" data-reveal="" style={{ "--d": "280ms" }}>
+                  <div className="speaker-card__top">
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/Vrijraj Singh.webp" alt="Vrijraj Singh" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">Firebase &amp; Web</span>
+                  </div>
+                  <h4>Vrijraj Singh</h4>
+                  <p className="speaker-card__role">GDG Jalandhar · Tech Lead | GDE For Firebase &amp; Web</p>
+                </article>
+                <article className="speaker-card speaker-card--green tilt" data-reveal="" style={{ "--d": "350ms" }}>
+                  <div className="speaker-card__top">
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/Ravi Rawal.png" alt="Ravi Rawal" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">OLX India</span>
+                  </div>
+                  <h4>Ravi Rawal</h4>
+                  <p className="speaker-card__role">Principal Engineer · OLX India</p>
+                </article>
+                <article className="speaker-card speaker-card--yellow tilt" data-reveal="" style={{ "--d": "420ms" }}>
+                  <div className="speaker-card__top">
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/Shruti Tiwari.webp" alt="Shruti Tiwari" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">GenRocket</span>
+                  </div>
+                  <h4>Shruti Tiwari</h4>
+                  <p className="speaker-card__role">B2B SaaS Product Marketing Leader · GenRocket</p>
+                </article>
+                <article className="speaker-card speaker-card--red tilt" data-reveal="" style={{ "--d": "490ms" }}>
+                  <div className="speaker-card__top">
+                    <div className="speaker-card__avatar">
+                      <img src="/assets/speakers/Nitin Tiwari.webp" alt="Nitin Tiwari" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                    </div>
+                    <span className="speaker-card__track">Zelar</span>
+                  </div>
+                  <h4>Nitin Tiwari</h4>
+                  <p className="speaker-card__role">Lead Data Scientist · Zelar</p>
                 </article>
               </div>
             </div>
