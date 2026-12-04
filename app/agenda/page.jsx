@@ -20,18 +20,30 @@ export const metadata = {
     title: "Agenda & Speakers — DevFest Prayagraj 2026",
     description: "Explore the complete schedule, keynote sessions, hands-on workshops, and confirmed GDE speakers for DevFest Prayagraj 2026 at NCZCC.",
     type: "website",
-    url: "/agenda"
+    url: "/agenda",
+    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "Agenda & Speakers — DevFest Prayagraj 2026" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "Agenda & Speakers — DevFest Prayagraj 2026",
-    description: "Explore the complete schedule, keynote sessions, hands-on workshops, and confirmed GDE speakers for DevFest Prayagraj 2026 at NCZCC."
+    description: "Explore the complete schedule, keynote sessions, hands-on workshops, and confirmed GDE speakers for DevFest Prayagraj 2026 at NCZCC.",
+    images: ["/assets/img/og.png"]
   }
+};
+
+const agendaJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://devfest-prayagraj-2026.vercel.app/" },
+    { "@type": "ListItem", position: 2, name: "Agenda & Speakers", item: "https://devfest-prayagraj-2026.vercel.app/agenda" }
+  ]
 };
 
 export default function AgendaPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(agendaJsonLd) }} />
       <SkipLink />
       <ScrollProgress />
       <SvgSprite />

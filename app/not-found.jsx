@@ -8,7 +8,11 @@ export const metadata = {
   title: {
     absolute: "404 — Page Not Found | DevFest Prayagraj 2026"
   },
-  description: "The page you are looking for does not exist. Explore the schedule, crew, or badge studio for DevFest Prayagraj 2026."
+  description: "The page you are looking for does not exist. Explore the schedule, crew, or badge studio for DevFest Prayagraj 2026.",
+  robots: {
+    index: false,
+    follow: true
+  }
 };
 
 export default function NotFound() {

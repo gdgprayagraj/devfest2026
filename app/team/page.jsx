@@ -19,12 +19,14 @@ export const metadata = {
     title: "The Crew — DevFest Prayagraj 2026",
     description: "Meet the passionate organizers, developers, designers, and managers behind DevFest Prayagraj 2026.",
     type: "website",
-    url: "/team"
+    url: "/team",
+    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "The Crew — DevFest Prayagraj 2026" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "The Crew — DevFest Prayagraj 2026",
-    description: "Meet the passionate organizers, developers, designers, and managers behind DevFest Prayagraj 2026."
+    description: "Meet the passionate organizers, developers, designers, and managers behind DevFest Prayagraj 2026.",
+    images: ["/assets/img/og.png"]
   }
 };
 

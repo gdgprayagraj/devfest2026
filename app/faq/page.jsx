@@ -19,18 +19,111 @@ export const metadata = {
     title: "FAQ — DevFest Prayagraj 2026",
     description: "Quick answers before you pack your laptop for DevFest Prayagraj 2026 on 19 December at NCZCC, Civil Lines.",
     type: "website",
-    url: "/faq"
+    url: "/faq",
+    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "FAQ — DevFest Prayagraj 2026" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "FAQ — DevFest Prayagraj 2026",
-    description: "Quick answers before you pack your laptop for DevFest Prayagraj 2026 on 19 December at NCZCC, Civil Lines."
+    description: "Quick answers before you pack your laptop for DevFest Prayagraj 2026 on 19 December at NCZCC, Civil Lines.",
+    images: ["/assets/img/og.png"]
   }
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is DevFest?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "DevFest is a tech conference that Google Developer Groups run in cities around the world. In Prayagraj, it is a full day of talks, hands-on workshops and meeting other builders, all around Google tools like Gemini, Android, Firebase, Google Cloud and the web."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "What is Google Developer Groups (GDG)?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Google Developer Groups (GDGs) are free, local communities for anyone who builds with Google technology. GDG Prayagraj runs meetups, study jams and workshops all year. DevFest is our biggest day of the year."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "When and where is the event taking place?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Saturday, 19th December 2026, from 9:00 AM to 6:00 PM at North Central Zone Cultural Centre (NCZCC) Auditorium, Civil Lines, Prayagraj."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "Will the accommodation facility be provided to attendees?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "We can't arrange a stay for attendees, so please book your own if you're coming from outside Prayagraj. December is a busy month in the city, so book early."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "Will I get perks for attending?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Every attendee gets official DevFest swag and a badge, lunch and refreshments, and a participation certificate."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "Will there be networking opportunities?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes, and we plan for it. The lunch break, the closing high tea and the hallway between sessions are made for meeting speakers, partners and other developers."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "Is there any age limit to register?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No age limit. If you're curious about tech, you're welcome, whether you're in school, in college or ten years into your career."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "Do I need to bring a laptop?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For the talks, no. For the hands-on workshops, yes. Bring a charged laptop and a charger."
+          }
+        },
+        {
+          "@type": "Question",
+          name: "Can I volunteer or speak at DevFest?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Follow GDG Prayagraj on Instagram or LinkedIn. We post calls for volunteers and speakers there first."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://devfest-prayagraj-2026.vercel.app/" },
+        { "@type": "ListItem", position: 2, name: "FAQ", item: "https://devfest-prayagraj-2026.vercel.app/faq" }
+      ]
+    }
+  ]
 };
 
 export default function FaqPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <SkipLink />
       <ScrollProgress />
       <SvgSprite />

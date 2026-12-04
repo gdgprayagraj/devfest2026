@@ -19,12 +19,14 @@ export const metadata = {
     title: "Badge Studio — DevFest Prayagraj 2026",
     description: "Design, personalize, and download your official DevFest Prayagraj 2026 badge. Choose your role, stream colour, and share with the community.",
     type: "website",
-    url: "/badge"
+    url: "/badge",
+    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "DevFest Prayagraj 2026 Badge Studio" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "Badge Studio — DevFest Prayagraj 2026",
-    description: "Design, personalize, and download your official DevFest Prayagraj 2026 badge. Choose your role, stream colour, and share with the community."
+    description: "Design, personalize, and download your official DevFest Prayagraj 2026 badge. Choose your role, stream colour, and share with the community.",
+    images: ["/assets/img/og.png"]
   }
 };
 

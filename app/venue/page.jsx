@@ -19,18 +19,51 @@ export const metadata = {
     title: "Venue — DevFest Prayagraj 2026",
     description: "Find your way to North Central Zone Cultural Centre (NCZCC), Civil Lines, Prayagraj on 19 December 2026.",
     type: "website",
-    url: "/venue"
+    url: "/venue",
+    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "Venue — DevFest Prayagraj 2026 at NCZCC" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "Venue — DevFest Prayagraj 2026",
-    description: "Find your way to North Central Zone Cultural Centre (NCZCC), Civil Lines, Prayagraj on 19 December 2026."
+    description: "Find your way to North Central Zone Cultural Centre (NCZCC), Civil Lines, Prayagraj on 19 December 2026.",
+    images: ["/assets/img/og.png"]
   }
+};
+
+const venueJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Place",
+      name: "North Central Zone Cultural Centre (NCZCC)",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "14, CSP Singh Marg, Civil Lines",
+        addressLocality: "Prayagraj",
+        addressRegion: "Uttar Pradesh",
+        postalCode: "211001",
+        addressCountry: "IN"
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 25.4639,
+        longitude: 81.8239
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://devfest-prayagraj-2026.vercel.app/" },
+        { "@type": "ListItem", position: 2, name: "Venue", item: "https://devfest-prayagraj-2026.vercel.app/venue" }
+      ]
+    }
+  ]
 };
 
 export default function VenuePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(venueJsonLd) }} />
       <SkipLink />
       <ScrollProgress />
       <SvgSprite />

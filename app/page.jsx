@@ -22,47 +22,81 @@ export const metadata = {
     title: "DevFest Prayagraj 2026 — Where Ideas Find Their Confluence",
     description: "One day. Three streams. Infinite ideas. DevFest returns to the Sangam city on 19 December 2026 at NCZCC Prayagraj, Civil Lines.",
     type: "website",
-    url: "/"
+    url: "/",
+    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "DevFest Prayagraj 2026 — Where Ideas Find Their Confluence" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "DevFest Prayagraj 2026 — Where Ideas Find Their Confluence",
-    description: "19 December 2026 at NCZCC Prayagraj, Civil Lines. Agentic AI, Google Cloud, Android, web and community at the Sangam."
+    description: "19 December 2026 at NCZCC Prayagraj, Civil Lines. Agentic AI, Google Cloud, Android, web and community at the Sangam.",
+    images: ["/assets/img/og.png"]
   }
 };
 
 const eventJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Event",
-  name: "DevFest Prayagraj 2026",
-  description: "A one-day community-led developer conference by GDG Prayagraj on agentic AI, Google Cloud, Android and the web, held at the Sangam city.",
-  startDate: "2026-12-19T09:00:00+05:30",
-  endDate: "2026-12-19T18:00:00+05:30",
-  eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-  eventStatus: "https://schema.org/EventScheduled",
-  image: "https://devfest-prayagraj-2026.vercel.app/assets/img/og.png",
-  location: {
-    "@type": "Place",
-    name: "North Central Zone Cultural Centre (NCZCC)",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "14, CSP Singh Marg, Civil Lines",
-      addressLocality: "Prayagraj",
-      addressRegion: "Uttar Pradesh",
-      postalCode: "211001",
-      addressCountry: "IN"
+  "@graph": [
+    {
+      "@type": "Event",
+      name: "DevFest Prayagraj 2026",
+      description: "A one-day community-led developer conference by GDG Prayagraj on agentic AI, Google Cloud, Android and the web, held at the Sangam city.",
+      url: "https://devfest-prayagraj-2026.vercel.app/",
+      startDate: "2026-12-19T09:00:00+05:30",
+      endDate: "2026-12-19T18:00:00+05:30",
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      eventStatus: "https://schema.org/EventScheduled",
+      image: "https://devfest-prayagraj-2026.vercel.app/assets/img/og.png",
+      location: {
+        "@type": "Place",
+        name: "North Central Zone Cultural Centre (NCZCC)",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "14, CSP Singh Marg, Civil Lines",
+          addressLocality: "Prayagraj",
+          addressRegion: "Uttar Pradesh",
+          postalCode: "211001",
+          addressCountry: "IN"
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 25.4639,
+          longitude: 81.8239
+        }
+      },
+      organizer: {
+        "@type": "Organization",
+        name: "GDG Prayagraj",
+        url: "https://gdg.community.dev/gdg-prayagraj/"
+      },
+      offers: {
+        "@type": "Offer",
+        url: "https://gdg.community.dev/gdg-prayagraj/",
+        price: "0",
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        validFrom: "2026-11-01T00:00:00+05:30"
+      },
+      performer: [
+        { "@type": "Person", name: "Namrata More" },
+        { "@type": "Person", name: "Saurabh Mishra" },
+        { "@type": "Person", name: "Srushti Raybhoge" },
+        { "@type": "Person", name: "Pankaj Rai" },
+        { "@type": "Person", name: "Vrijraj Singh" },
+        { "@type": "Person", name: "Ravi Rawal" },
+        { "@type": "Person", name: "Shruti Tiwari" },
+        { "@type": "Person", name: "Nitin Tiwari" }
+      ]
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 25.4639,
-      longitude: 81.8239
+    {
+      "@type": "VideoObject",
+      name: "DevFest Prayagraj 2026 — Teaser Film",
+      description: "A journey through the energy, ideas, and community moments that bring DevFest Prayagraj together.",
+      thumbnailUrl: "https://devfest-prayagraj-2026.vercel.app/assets/img/hero-sangam.webp",
+      contentUrl: "https://devfest-prayagraj-2026.vercel.app/assets/video/VID-20261124-WA0020.mp4",
+      uploadDate: "2026-11-25T00:00:00+05:30",
+      duration: "PT1M5S"
     }
-  },
-  organizer: {
-    "@type": "Organization",
-    name: "GDG Prayagraj",
-    url: "https://gdg.community.dev/gdg-prayagraj/"
-  }
+  ]
 };
 
 export default function HomePage() {
