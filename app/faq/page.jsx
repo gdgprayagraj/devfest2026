@@ -6,6 +6,7 @@ import MobileMenu from '@/components/MobileMenu';
 import SiteFooter from '@/components/SiteFooter';
 import ToTop from '@/components/ToTop';
 import './faq.css';
+import { breadcrumbJsonLd } from '@/lib/siteConfig';
 
 export const metadata = {
   title: {
@@ -110,13 +111,10 @@ const faqJsonLd = {
         }
       ]
     },
-    {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://devfest-prayagraj-2026.vercel.app/" },
-        { "@type": "ListItem", position: 2, name: "FAQ", item: "https://devfest-prayagraj-2026.vercel.app/faq" }
-      ]
-    }
+    breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "FAQ", path: "/faq" },
+    ])
   ]
 };
 

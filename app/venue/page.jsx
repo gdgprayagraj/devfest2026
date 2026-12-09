@@ -6,6 +6,7 @@ import MobileMenu from '@/components/MobileMenu';
 import SiteFooter from '@/components/SiteFooter';
 import ToTop from '@/components/ToTop';
 import './venue.css';
+import { breadcrumbJsonLd } from '@/lib/siteConfig';
 
 export const metadata = {
   title: {
@@ -50,13 +51,10 @@ const venueJsonLd = {
         longitude: 81.8239
       }
     },
-    {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://devfest-prayagraj-2026.vercel.app/" },
-        { "@type": "ListItem", position: 2, name: "Venue", item: "https://devfest-prayagraj-2026.vercel.app/venue" }
-      ]
-    }
+    breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "Venue", path: "/venue" },
+    ])
   ]
 };
 
