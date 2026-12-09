@@ -7,6 +7,7 @@ import SiteFooter from '@/components/SiteFooter';
 import ToTop from '@/components/ToTop';
 import './agenda.css';
 import { PREVIOUS_SPEAKERS } from '@/lib/previousSpeakers';
+import { breadcrumbJsonLd } from '@/lib/siteConfig';
 
 export const metadata = {
   title: {
@@ -31,14 +32,10 @@ export const metadata = {
   }
 };
 
-const agendaJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://devfest-prayagraj-2026.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "Agenda & Speakers", item: "https://devfest-prayagraj-2026.vercel.app/agenda" }
-  ]
-};
+const agendaJsonLd = breadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Agenda & Speakers", path: "/agenda" },
+]);
 
 export default function AgendaPage() {
   return (
