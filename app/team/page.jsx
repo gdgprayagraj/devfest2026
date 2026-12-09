@@ -70,11 +70,11 @@ export default function TeamPage() {
             </div>
             <div className="team-filters-wrap">
               <div aria-label="Filter team by department" className="tabs" role="tablist">
-                <button className="tab is-active" data-filter="all">All (42)</button>
+                <button className="tab is-active" data-filter="all">All (44)</button>
                 {" "}
                 <button className="tab" data-filter="tech-team">Tech Team (6)</button>
                 {" "}
-                <button className="tab" data-filter="design-and-media">{"Design & Media (5)"}</button>
+                <button className="tab" data-filter="design-and-media">{"Design & Media (7)"}</button>
                 {" "}
                 <button className="tab" data-filter="logistics-and-management">{"Logistics & Management (17)"}</button>
                 {" "}
@@ -263,6 +263,32 @@ export default function TeamPage() {
                   </span>
                 </div>
                 <h3>Vanshika Sharma</h3>
+                <p className="person__role">{"Design & Media"}</p>
+              </article>
+              <article className="person person--red tilt" data-dept="design-and-media" data-hi="Pixel Craft!" data-reveal="" style={{ "--d": "150ms" }}>
+                <div className="person__avatar">
+                  <img alt="Himanshu K Verma" className="person__img" height="104" loading="lazy" src="/assets/team/himanshu_k_verma.jpeg" width="104" />
+                  <div aria-hidden="true" className="person__ring" />
+                  <span aria-hidden="true" className="person__check">
+                    <svg className="ic">
+                      <use href="#i-check" />
+                    </svg>
+                  </span>
+                </div>
+                <h3>Himanshu K Verma</h3>
+                <p className="person__role">{"Design & Media"}</p>
+              </article>
+              <article className="person person--blue tilt" data-dept="design-and-media" data-hi="Design Flow!" data-reveal="" style={{ "--d": "200ms" }}>
+                <div className="person__avatar">
+                  <img alt="Mohammad Manhar" className="person__img" height="104" loading="lazy" src="/assets/team/mohammad_manhar.jpeg" width="104" />
+                  <div aria-hidden="true" className="person__ring" />
+                  <span aria-hidden="true" className="person__check">
+                    <svg className="ic">
+                      <use href="#i-check" />
+                    </svg>
+                  </span>
+                </div>
+                <h3>Mohammad Manhar</h3>
                 <p className="person__role">{"Design & Media"}</p>
               </article>
               <article className="person person--red tilt" data-dept="social-media-and-pr" data-hi="Trending!" data-reveal="" style={{ "--d": "150ms" }}>
