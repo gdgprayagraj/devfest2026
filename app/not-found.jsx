@@ -47,6 +47,10 @@ export default function NotFound() {
                 <span>Explore Agenda</span>
               </a>
               {" "}
+              <a className="btn btn--ghost magnetic" href="/speakers">
+                <span>Speakers</span>
+              </a>
+              {" "}
               <a className="btn btn--ghost magnetic" href="/team">
                 <span>The Crew</span>
               </a>
