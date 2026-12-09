@@ -2,7 +2,8 @@ import { registerLinkProps } from '@/lib/registration';
 
 const LINKS = [
   { href: '/', label: 'Home' },
-  { href: '/agenda', label: 'Agenda & Speakers' },
+  { href: '/agenda', label: 'Agenda' },
+  { href: '/speakers', label: 'Speakers' },
   { href: '/team', label: 'The Crew' },
   { href: '/badge', label: 'Badge Studio' },
   { href: '/venue', label: 'Venue' },
