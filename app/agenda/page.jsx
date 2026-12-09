@@ -7,34 +7,35 @@ import SiteFooter from '@/components/SiteFooter';
 import ToTop from '@/components/ToTop';
 import './agenda.css';
 import { PREVIOUS_SPEAKERS } from '@/lib/previousSpeakers';
-import { breadcrumbJsonLd } from '@/lib/siteConfig';
+import { CONFIRMED_SPEAKERS } from '@/lib/speakers';
+import { GDG_EVENT_URL, breadcrumbJsonLd } from '@/lib/siteConfig';
 
 export const metadata = {
   title: {
-    absolute: "Agenda & Speakers — DevFest Prayagraj 2026"
+    absolute: "Agenda & Schedule — DevFest Prayagraj 2026"
   },
-  description: "Explore the full schedule, workshops, breakout sessions, and speaker line-up for DevFest Prayagraj 2026.",
+  description: "Explore the full 19 December 2026 schedule (10:30 AM – 6:30 PM IST), workshops, breakout sessions, and confirmed speakers at NCZCC, Civil Lines, Prayagraj.",
   alternates: {
     canonical: "/agenda"
   },
   openGraph: {
-    title: "Agenda & Speakers — DevFest Prayagraj 2026",
-    description: "Explore the complete schedule, keynote sessions, hands-on workshops, and confirmed GDE speakers for DevFest Prayagraj 2026 at NCZCC.",
+    title: "Agenda & Schedule — DevFest Prayagraj 2026",
+    description: "Full-day conference schedule, hands-on workshops, and confirmed GDE speakers for DevFest Prayagraj 2026 at NCZCC.",
     type: "website",
     url: "/agenda",
-    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "Agenda & Speakers — DevFest Prayagraj 2026" }]
+    images: [{ url: "/assets/img/og.png", width: 1200, height: 630, alt: "Agenda & Schedule — DevFest Prayagraj 2026" }]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agenda & Speakers — DevFest Prayagraj 2026",
-    description: "Explore the complete schedule, keynote sessions, hands-on workshops, and confirmed GDE speakers for DevFest Prayagraj 2026 at NCZCC.",
+    title: "Agenda & Schedule — DevFest Prayagraj 2026",
+    description: "Full-day conference schedule, hands-on workshops, and confirmed GDE speakers for DevFest Prayagraj 2026 at NCZCC.",
     images: ["/assets/img/og.png"]
   }
 };
 
 const agendaJsonLd = breadcrumbJsonLd([
   { name: "Home", path: "/" },
-  { name: "Agenda & Speakers", path: "/agenda" },
+  { name: "Agenda", path: "/agenda" },
 ]);
 
 export default function AgendaPage() {
@@ -57,11 +58,11 @@ export default function AgendaPage() {
               {" "}Back to Home
             </a>
             <div>
-              <span className="agenda-tag mono">SATURDAY · 19 DECEMBER 2026 · NCZCC</span>
+              <span className="agenda-tag mono">SATURDAY · 19 DECEMBER 2026 · 10:30 AM – 6:30 PM IST · NCZCC</span>
             </div>
-            <h1 className="section-title">{"Schedule & Speakers"}</h1>
+            <h1 className="section-title">{"Schedule & Sessions"}</h1>
             <p className="section-intro" style={{ maxWidth: "680px", margin: "0 auto" }}>
-              One stage, two labs and a demo carnival. Here is how the day runs, from the first chai to the last group photo.
+              One stage, two labs and a demo carnival. Here is how the day runs from morning check-in through the closing cohort photo.
             </p>
           </div>
         </section>
@@ -90,6 +91,12 @@ export default function AgendaPage() {
                     {" "}
                     <span>Add to calendar</span>
                   </button>
+                  <a className="btn btn--ink btn--small" href="/speakers" style={{ padding: "6px 14px", fontSize: "13px" }}>
+                    <span>Meet Speakers</span>
+                    <svg className="ic">
+                      <use href="#i-arrow" />
+                    </svg>
+                  </a>
                 </div>
               </div>
             </div>
@@ -103,106 +110,86 @@ export default function AgendaPage() {
                 {" "}
                 <button className="tab" role="tab" aria-selected="false" data-filter="breakout">Breakouts</button>
               </div>
-              <span className="programme__date mono">SAT · 19.12.2026 · NCZCC</span>
+              <span className="programme__date mono">SAT · 19.12.2026 · 10:30–18:30 IST</span>
             </div>
             <div className="agenda" id="agenda">
               <article className="agenda-item" data-room="all">
-                <div className="agenda-item__time">09:00</div>
+                <div className="agenda-item__time">09:30</div>
                 <div className="agenda-item__dot agenda-item__dot--ink" />
                 <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Entry</span>
-                  <h3>{"Entry & Welcome Ceremony"}</h3>
-                  <p>Participant registration, badge collection, welcome address, and community networking.</p>
+                  <span className="agenda-item__kind">Check-in</span>
+                  <h3>{"Registration, Badge Collection & Networking"}</h3>
+                  <p>Doors open for participant check-in, attendee badge pick-up, morning tea, and hallway networking.</p>
                 </div>
                 <div className="agenda-item__room">Atrium</div>
               </article>
-              <article className="agenda-item" data-room="all">
-                <div className="agenda-item__time">09:30</div>
-                <div className="agenda-item__dot agenda-item__dot--yellow" />
-                <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Celebration</span>
-                  <h3>Cake Cutting Ceremony</h3>
-                  <p>Official kickoff celebrating the spirit of DevFest with community members and leaders.</p>
-                </div>
-                <div className="agenda-item__room">Main stage</div>
-              </article>
-              <article className="agenda-item" data-room="main">
-                <div className="agenda-item__time">10:00</div>
-                <div className="agenda-item__dot agenda-item__dot--blue" />
-                <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Keynote</span>
-                  <h3>{"Opening Keynote & Community Vision"}</h3>
-                  <p>Welcome address by Ankit Kumar Verma and GDG Prayagraj leads on the technology confluence in the Sangam city.</p>
-                </div>
-                <div className="agenda-item__room">Main stage</div>
-              </article>
               <article className="agenda-item" data-room="main">
                 <div className="agenda-item__time">10:30</div>
-                <div className="agenda-item__dot agenda-item__dot--green" />
-                <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Session 1</span>
-                  <h3>Speaker reveal soon.</h3>
-                  <p>{"A Web & Open Source talk. The speaker and title drop with the final agenda."}</p>
-                </div>
-                <div className="agenda-item__room">Main stage</div>
-              </article>
-              <article className="agenda-item" data-room="main">
-                <div className="agenda-item__time">11:10</div>
                 <div className="agenda-item__dot agenda-item__dot--blue" />
                 <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Session 2</span>
-                  <h3>Speaker reveal soon.</h3>
-                  <p>{"An AI & Cloud talk. The speaker and title drop with the final agenda."}</p>
+                  <span className="agenda-item__kind">Opening Keynote</span>
+                  <h3>{"Welcome & DevFest ’26 Kickoff — Ankit Kumar Verma & Hridyesh Gupta"}</h3>
+                  <p>Opening remarks from GDG Prayagraj Organizer Ankit Kumar Verma and Co-organizer &amp; Facilitator Hridyesh Gupta.</p>
                 </div>
                 <div className="agenda-item__room">Main stage</div>
               </article>
               <article className="agenda-item" data-room="main">
-                <div className="agenda-item__time">11:40</div>
+                <div className="agenda-item__time">11:00</div>
+                <div className="agenda-item__dot agenda-item__dot--green" />
+                <div className="agenda-item__main">
+                  <span className="agenda-item__kind">Session 1 · ML &amp; AI</span>
+                  <h3>{"Nitin Tiwari — Applied Machine Learning & Generative AI"}</h3>
+                  <p>Insights from Lead Data Scientist (Zelar) and Google Developer Expert in Machine Learning. Final talk title to be announced.</p>
+                </div>
+                <div className="agenda-item__room">Main stage</div>
+              </article>
+              <article className="agenda-item" data-room="main">
+                <div className="agenda-item__time">11:45</div>
                 <div className="agenda-item__dot agenda-item__dot--yellow" />
                 <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Session 3</span>
-                  <h3>Speaker reveal soon.</h3>
-                  <p>{"An Android & Mobile talk. The speaker and title drop with the final agenda."}</p>
+                  <span className="agenda-item__kind">Session 2 · Firebase &amp; Agentic AI</span>
+                  <h3>{"Srushti Raybhoge — Agentic AI & Robust Architecture"}</h3>
+                  <p>Google Developer Expert in Firebase &amp; full-stack engineer bridging scalable architecture with agentic AI. Final talk title to be announced.</p>
                 </div>
                 <div className="agenda-item__room">Main stage</div>
               </article>
               <article className="agenda-item" data-room="main">
-                <div className="agenda-item__time">12:20</div>
+                <div className="agenda-item__time">12:30</div>
                 <div className="agenda-item__dot agenda-item__dot--red" />
                 <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Session 4</span>
-                  <h3>Speaker reveal soon.</h3>
-                  <p>A Machine Learning talk. The speaker and title drop with the final agenda.</p>
+                  <span className="agenda-item__kind">Session 3 · Mobile &amp; Cloud AI</span>
+                  <h3>{"Pankaj Rai — Next-Gen Mobile & AI Interactions"}</h3>
+                  <p>Google Developer Expert (Cloud AI, Firebase, Android) &amp; US Patent Holder on handheld AI innovation. Final talk title to be announced.</p>
                 </div>
                 <div className="agenda-item__room">Main stage</div>
               </article>
-              <article className="agenda-item agenda-item--break" data-room="all">
-                <div className="agenda-item__time">13:00</div>
+              <article className="agenda-item" data-room="all">
+                <div className="agenda-item__time">13:15</div>
                 <div className="agenda-item__dot agenda-item__dot--ink" />
                 <div className="agenda-item__main">
                   <span className="agenda-item__kind">Break</span>
                   <h3>{"Lunch & Networking Break"}</h3>
-                  <p>Relax, recharge, and connect with fellow developers, speakers, community partners and mentors.</p>
+                  <p>Relax, recharge, and connect with fellow developers, speakers, community partners, and mentors.</p>
                 </div>
                 <div className="agenda-item__room">Lawn</div>
               </article>
               <article className="agenda-item" data-room="workshop">
-                <div className="agenda-item__time">14:00</div>
+                <div className="agenda-item__time">14:15</div>
                 <div className="agenda-item__dot agenda-item__dot--yellow" />
                 <div className="agenda-item__main">
                   <span className="agenda-item__kind">Hands-on Lab</span>
-                  <h3>{"Parallel Workshop: Gemini CLI & MCP Integration"}</h3>
-                  <p>Hands-on deep dive guided by industry experts — build and deploy functional tools connected to Gemini models.</p>
+                  <h3>{"Parallel Workshop: Gemini & Gemma Agentic Track"}</h3>
+                  <p>Guided technical workshop exploring Gemini models, Gemma tooling, and building practical AI workflows.</p>
                 </div>
                 <div className="agenda-item__room">AI Lab</div>
               </article>
               <article className="agenda-item" data-room="workshop">
-                <div className="agenda-item__time">14:00</div>
+                <div className="agenda-item__time">14:15</div>
                 <div className="agenda-item__dot agenda-item__dot--green" />
                 <div className="agenda-item__main">
                   <span className="agenda-item__kind">Hands-on Lab</span>
-                  <h3>{"Parallel Workshop: Firebase & Android Modern Tooling"}</h3>
-                  <p>Guided sprint setting up Firebase backend services and Jetpack Compose state architecture.</p>
+                  <h3>{"Parallel Workshop: Firebase & Modern Web Track"}</h3>
+                  <p>Interactive builder sprint covering Firebase app architecture, web performance, and deployment best practices.</p>
                 </div>
                 <div className="agenda-item__room">Build Studio</div>
               </article>
@@ -210,29 +197,39 @@ export default function AgendaPage() {
                 <div className="agenda-item__time">15:30</div>
                 <div className="agenda-item__dot agenda-item__dot--blue" />
                 <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Breakout</span>
-                  <h3>Speaker reveal soon.</h3>
-                  <p>{"An AI & Cloud fireside talk. The speaker and title drop with the final agenda."}</p>
+                  <span className="agenda-item__kind">Session 4 · Payments &amp; Product</span>
+                  <h3>{"Namrata More — Crafting User-Centric Payment Products"}</h3>
+                  <p>GDE for Payments, WTM Ambassador, and Product Manager at OneCard. Final talk title to be announced.</p>
                 </div>
                 <div className="agenda-item__room">Cloud Room</div>
               </article>
-              <article className="agenda-item" data-room="all">
-                <div className="agenda-item__time">16:30</div>
-                <div className="agenda-item__dot agenda-item__dot--ink" />
+              <article className="agenda-item" data-room="breakout">
+                <div className="agenda-item__time">16:15</div>
+                <div className="agenda-item__dot agenda-item__dot--yellow" />
                 <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Showcase</span>
-                  <h3>{"Demo Carnival & Community Recognition"}</h3>
-                  <p>Showcase of standout hackathon builds, community awards, and mentor felicitations.</p>
+                  <span className="agenda-item__kind">Session 5 · AI Product &amp; GTM</span>
+                  <h3>{"Shruti Tiwari — Product Strategy & AI-Led Narratives"}</h3>
+                  <p>B2B SaaS Product Marketing Leader at GenRocket &amp; WTM Ambassador, alongside GDE Saurabh Mishra. Final talk titles to be announced.</p>
                 </div>
                 <div className="agenda-item__room">Main stage</div>
               </article>
               <article className="agenda-item" data-room="all">
-                <div className="agenda-item__time">17:30</div>
+                <div className="agenda-item__time">17:15</div>
                 <div className="agenda-item__dot agenda-item__dot--ink" />
                 <div className="agenda-item__main">
-                  <span className="agenda-item__kind">Close</span>
+                  <span className="agenda-item__kind">Showcase</span>
+                  <h3>{"Demo Carnival & Community Recognition"}</h3>
+                  <p>Showcase of standout hackathon builds, GDE Engineering spotlight with Saurabh Mishra, and community awards.</p>
+                </div>
+                <div className="agenda-item__room">Main stage</div>
+              </article>
+              <article className="agenda-item" data-room="all">
+                <div className="agenda-item__time">18:00</div>
+                <div className="agenda-item__dot agenda-item__dot--ink" />
+                <div className="agenda-item__main">
+                  <span className="agenda-item__kind">Close · Ends 18:30</span>
                   <h3>{"Closing Ceremony, Community Photo & High Tea"}</h3>
-                  <p>Group photograph of the GDG Prayagraj cohort, swag distribution, and one last chai at the confluence.</p>
+                  <p>Group photograph of the GDG Prayagraj cohort, closing remarks, swag distribution, and one last chai at the confluence.</p>
                 </div>
                 <div className="agenda-item__room">Atrium</div>
               </article>
@@ -284,18 +281,18 @@ export default function AgendaPage() {
                   <em>Stage.</em>
                 </h2>
                 <p className="lede" data-reveal="" style={{ "--d": "120ms" }}>
-                  Leading Google Developer Experts (GDEs), open-source architects and community builders delivering practical, production-tested insights.
+                  Leading Google Developer Experts (GDEs), product leaders and community builders delivering practical, production-tested insights.
                 </p>
                 <div className="speakers__actions" data-reveal="" style={{ "--d": "180ms" }}>
-                  <a className="btn btn--ink magnetic" href="#speakers">
-                    <span>View all speakers</span>
+                  <a className="btn btn--ink magnetic" href="/speakers">
+                    <span>Full speakers page</span>
                     <svg className="ic">
                       <use href="#i-arrow" />
                     </svg>
                   </a>
                   {" "}
-                  <a className="btn btn--ghost magnetic" href="https://gdg.community.dev/gdg-prayagraj/" target="_blank" rel="noopener">
-                    <span>Join community</span>
+                  <a className="btn btn--ghost magnetic" href={GDG_EVENT_URL} target="_blank" rel="noopener noreferrer">
+                    <span>GDG event page</span>
                     <svg className="ic">
                       <use href="#i-arrow" />
                     </svg>
@@ -306,9 +303,9 @@ export default function AgendaPage() {
                   <div>
                     <strong>Google Developer Experts</strong>
                     <span>·</span>
-                    <strong>Wikimedia Foundation</strong>
+                    <strong>Women Techmakers</strong>
                     <span>·</span>
-                    <strong>TFUG</strong>
+                    <strong>GDG Prayagraj</strong>
                   </div>
                 </div>
               </div>
@@ -332,9 +329,9 @@ export default function AgendaPage() {
                     </svg>
                   </span>
                   {" "}
-                  <span className="mono">GDE · Firebase &amp; Web</span>
-                  <h3>Vrijraj Singh</h3>
-                  <p>Tech Lead and Google Developer Expert for Firebase &amp; Web from GDG Jalandhar.</p>
+                  <span className="mono">GDE · Firebase &amp; AI</span>
+                  <h3>Srushti Raybhoge</h3>
+                  <p>Google Developer Expert in Firebase and full-stack engineer bridging architecture with agentic AI.</p>
                   <span className="slot-card__foot">Speaker · DevFest ’26</span>
                 </article>
                 <article className="slot-card">
@@ -344,9 +341,9 @@ export default function AgendaPage() {
                     </svg>
                   </span>
                   {" "}
-                  <span className="mono">Zelar · Data Science</span>
-                  <h3>Nitin Tiwari</h3>
-                  <p>Lead Data Scientist at Zelar and Google Developer Expert in Machine Learning.</p>
+                  <span className="mono">GDE · Cloud AI &amp; Android</span>
+                  <h3>Pankaj Rai</h3>
+                  <p>Google Developer Expert and US Patent Holder shaping next-generation mobile and AI experiences.</p>
                   <span className="slot-card__foot">Speaker · DevFest ’26</span>
                 </article>
               </div>
@@ -354,92 +351,36 @@ export default function AgendaPage() {
             <div className="speaker-wall">
               <div className="speaker-wall__head" data-reveal="">
                 <h3>
-                  Featured{" "}
+                  Confirmed{" "}
                   <em>Speakers.</em>
                 </h3>
-                <span className="speaker-wall__badge">2026 Line-up</span>
+                <a className="speaker-wall__badge" href="/speakers">View Bios &amp; Profiles →</a>
               </div>
               <div className="speaker-wall__grid">
-                <article className="speaker-card speaker-card--blue tilt" data-reveal="">
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/Namrata_More_Xd6Ag2Q.webp" alt="Namrata More" className="speaker-card__img" width="78" height="78" loading="lazy" />
+                {CONFIRMED_SPEAKERS.map((sp, idx) => (
+                  <article
+                    key={sp.name}
+                    className={`speaker-card speaker-card--${sp.color} tilt`}
+                    data-reveal=""
+                    style={{ "--d": `${idx * 70}ms` }}
+                  >
+                    <div className="speaker-card__top">
+                      <div className="speaker-card__avatar">
+                        <img
+                          src={sp.photo}
+                          alt={sp.name}
+                          className="speaker-card__img"
+                          width="78"
+                          height="78"
+                          loading="lazy"
+                        />
+                      </div>
+                      <span className="speaker-card__track">{sp.track}</span>
                     </div>
-                    <span className="speaker-card__track">GDE · WTM</span>
-                  </div>
-                  <h4>Namrata More</h4>
-                  <p className="speaker-card__role">GDE for Payments &amp; WTM Ambassador · Product Manager, OneCard</p>
-                </article>
-                <article className="speaker-card speaker-card--green tilt" data-reveal="" style={{ "--d": "70ms" }}>
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/WhatsApp Image 2026-03-28 at 11.14.17_jbQ2uQi.webp" alt="Saurabh Mishra" className="speaker-card__img" width="78" height="78" loading="lazy" />
-                    </div>
-                    <span className="speaker-card__track">Speaker</span>
-                  </div>
-                  <h4>Saurabh Mishra</h4>
-                  <p className="speaker-card__role">DevFest Prayagraj 2026 Speaker</p>
-                </article>
-                <article className="speaker-card speaker-card--yellow tilt" data-reveal="" style={{ "--d": "140ms" }}>
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/blob_9S0HREo.webp" alt="Srushti Raybhoge" className="speaker-card__img" width="78" height="78" loading="lazy" />
-                    </div>
-                    <span className="speaker-card__track">Firebase</span>
-                  </div>
-                  <h4>Srushti Raybhoge</h4>
-                  <p className="speaker-card__role">Google Developer Expert in Firebase</p>
-                </article>
-                <article className="speaker-card speaker-card--red tilt" data-reveal="" style={{ "--d": "210ms" }}>
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/blob_UswuBWw.webp" alt="Pankaj Rai" className="speaker-card__img" width="78" height="78" loading="lazy" />
-                    </div>
-                    <span className="speaker-card__track">Cloud AI · Firebase</span>
-                  </div>
-                  <h4>Pankaj Rai</h4>
-                  <p className="speaker-card__role">Google Developer Expert · Cloud AI, Firebase, Android</p>
-                </article>
-                <article className="speaker-card speaker-card--blue tilt" data-reveal="" style={{ "--d": "280ms" }}>
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/Vrijraj Singh.webp" alt="Vrijraj Singh" className="speaker-card__img" width="78" height="78" loading="lazy" />
-                    </div>
-                    <span className="speaker-card__track">Firebase &amp; Web</span>
-                  </div>
-                  <h4>Vrijraj Singh</h4>
-                  <p className="speaker-card__role">GDG Jalandhar · Tech Lead | GDE For Firebase &amp; Web</p>
-                </article>
-                <article className="speaker-card speaker-card--green tilt" data-reveal="" style={{ "--d": "350ms" }}>
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/Ravi Rawal.png" alt="Ravi Rawal" className="speaker-card__img" width="78" height="78" loading="lazy" />
-                    </div>
-                    <span className="speaker-card__track">OLX India</span>
-                  </div>
-                  <h4>Ravi Rawal</h4>
-                  <p className="speaker-card__role">Principal Engineer · OLX India</p>
-                </article>
-                <article className="speaker-card speaker-card--yellow tilt" data-reveal="" style={{ "--d": "420ms" }}>
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/Shruti Tiwari.webp" alt="Shruti Tiwari" className="speaker-card__img" width="78" height="78" loading="lazy" />
-                    </div>
-                    <span className="speaker-card__track">GenRocket</span>
-                  </div>
-                  <h4>Shruti Tiwari</h4>
-                  <p className="speaker-card__role">B2B SaaS Product Marketing Leader · GenRocket</p>
-                </article>
-                <article className="speaker-card speaker-card--red tilt" data-reveal="" style={{ "--d": "490ms" }}>
-                  <div className="speaker-card__top">
-                    <div className="speaker-card__avatar">
-                      <img src="/assets/speakers/Nitin Tiwari.webp" alt="Nitin Tiwari" className="speaker-card__img" width="78" height="78" loading="lazy" />
-                    </div>
-                    <span className="speaker-card__track">Zelar</span>
-                  </div>
-                  <h4>Nitin Tiwari</h4>
-                  <p className="speaker-card__role">Lead Data Scientist · Zelar</p>
-                </article>
+                    <h4>{sp.name}</h4>
+                    <p className="speaker-card__role">{sp.role} · {sp.company}</p>
+                  </article>
+                ))}
               </div>
             </div>
           </div>
