@@ -1,8 +1,7 @@
 import './globals.css';
 import SiteScripts from '@/components/SiteScripts';
 import MandalaBackdrop from '@/components/MandalaBackdrop';
-
-const SITE_URL = 'https://devfest-prayagraj-2026.vercel.app';
+import { SITE_URL } from '@/lib/siteConfig';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
