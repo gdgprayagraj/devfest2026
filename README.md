@@ -3,7 +3,7 @@
 > **Where Ideas Find Their Confluence**  
 > 19 December 2026 • North Central Zone Cultural Centre (NCZCC), Civil Lines, Prayagraj  
 > Organised by **Google Developer Groups (GDG) Prayagraj**  
-> 🌐 **Live Website**: [https://devfest2026-dusky.vercel.app/](https://devfest2026-dusky.vercel.app/)
+> 🌐 **Live Website**: [https://devfest.gdgprayagraj.com/](https://devfest.gdgprayagraj.com/)
 
 ---
 
@@ -31,7 +31,7 @@ The website is a Next.js (App Router) app with focused, statically prerendered p
    - Interactive track tabs (*All*, *Main stage*, *Workshops*, *Breakouts*) and confirmed Google Developer Expert (GDE) speaker profiles.
 
 3. **The Crew (`/team` · `app/team/page.jsx`)**
-   - Verified 42-member GDG Prayagraj organizing body and crew.
+   - Verified 44-member GDG Prayagraj organizing body and crew.
    - Instant department filter tabs (*Tech Team*, *Design & Media*, *Logistics & Management*, *Social Media & PR*, *Hosting*, *Photography*).
    - Optimized high-resolution portrait avatars with Google color borders and hover animations.
 
