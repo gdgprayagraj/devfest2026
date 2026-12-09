@@ -1,4 +1,5 @@
 import { registerLinkProps } from '@/lib/registration';
+import { SITE_URL } from '@/lib/siteConfig';
 import SkipLink from '@/components/SkipLink';
 import BoatPreloader from '@/components/BoatPreloader';
 import RibbonMarquee from '@/components/RibbonMarquee';
@@ -40,12 +41,12 @@ const eventJsonLd = {
       "@type": "Event",
       name: "DevFest Prayagraj 2026",
       description: "A one-day community-led developer conference by GDG Prayagraj on agentic AI, Google Cloud, Android and the web, held at the Sangam city.",
-      url: "https://devfest-prayagraj-2026.vercel.app/",
+      url: `${SITE_URL}/`,
       startDate: "2026-12-19T09:00:00+05:30",
       endDate: "2026-12-19T18:00:00+05:30",
       eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
       eventStatus: "https://schema.org/EventScheduled",
-      image: "https://devfest-prayagraj-2026.vercel.app/assets/img/og.png",
+      image: `${SITE_URL}/assets/img/og.png`,
       location: {
         "@type": "Place",
         name: "North Central Zone Cultural Centre (NCZCC)",
@@ -91,8 +92,8 @@ const eventJsonLd = {
       "@type": "VideoObject",
       name: "DevFest Prayagraj 2026 — Teaser Film",
       description: "A journey through the energy, ideas, and community moments that bring DevFest Prayagraj together.",
-      thumbnailUrl: "https://devfest-prayagraj-2026.vercel.app/assets/img/hero-sangam.webp",
-      contentUrl: "https://devfest-prayagraj-2026.vercel.app/assets/video/VID-20261124-WA0020.mp4",
+      thumbnailUrl: `${SITE_URL}/assets/img/hero-sangam.webp`,
+      contentUrl: `${SITE_URL}/assets/video/VID-20261124-WA0020.mp4`,
       uploadDate: "2026-11-25T00:00:00+05:30",
       duration: "PT1M5S"
     }
@@ -844,7 +845,7 @@ export default function HomePage() {
           </div>
           <div className="cal-modal__providers">
             {/* Google Calendar */}
-            <a className="cal-provider-btn cal-provider-btn--featured" id="calGcalLink" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=DevFest+Prayagraj+2026&dates=20261219T033000Z/20261219T123000Z&details=DevFest+Prayagraj+2026+by+GDG+Prayagraj+%E2%80%94+Where+Ideas+Find+Their+Confluence.+Website%3A+https%3A%2F%2Fdevfest-prayagraj-2026.vercel.app%2F&location=North+Central+Zone+Cultural+Centre+(NCZCC)%2C+14+CSP+Singh+Marg%2C+Civil+Lines%2C+Prayagraj%2C+Uttar+Pradesh+211001" target="_blank" rel="noopener noreferrer">
+            <a className="cal-provider-btn cal-provider-btn--featured" id="calGcalLink" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=DevFest+Prayagraj+2026&dates=20261219T033000Z/20261219T123000Z&details=DevFest+Prayagraj+2026+by+GDG+Prayagraj+%E2%80%94+Where+Ideas+Find+Their+Confluence.+Website%3A+https%3A%2F%2Fdevfest.gdgprayagraj.com%2F&location=North+Central+Zone+Cultural+Centre+(NCZCC)%2C+14+CSP+Singh+Marg%2C+Civil+Lines%2C+Prayagraj%2C+Uttar+Pradesh+211001" target="_blank" rel="noopener noreferrer">
               <span className="cal-icon">
                 <svg viewBox="0 0 24 24" width="22" height="22">
                   <path fill="#FFF" d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
@@ -864,7 +865,7 @@ export default function HomePage() {
               <span>Apple Calendar</span>
             </button>
             {/* Outlook Web */}
-            <a className="cal-provider-btn" href="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-19T03:30:00Z&enddt=2026-12-19T12:30:00Z&subject=DevFest+Prayagraj+2026&body=DevFest+Prayagraj+2026+by+GDG+Prayagraj.+Website%3A+https%3A%2F%2Fdevfest-prayagraj-2026.vercel.app%2F&location=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
+            <a className="cal-provider-btn" href="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-19T03:30:00Z&enddt=2026-12-19T12:30:00Z&subject=DevFest+Prayagraj+2026&body=DevFest+Prayagraj+2026+by+GDG+Prayagraj.+Website%3A+https%3A%2F%2Fdevfest.gdgprayagraj.com%2F&location=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
               <span className="cal-icon">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="#0078D4">
                   <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z" />
