@@ -210,7 +210,7 @@ export default function HomePage() {
                   {" "}
                   <span>
                     <b>Sat, 19 Dec 2026</b>
-                    <small>9:00 AM onwards</small>
+                    <small>10:30 AM onwards</small>
                   </span>
                 </div>
                 <div className="meta-pill">
