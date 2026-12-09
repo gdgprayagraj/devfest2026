@@ -6,6 +6,7 @@ import MobileMenu from '@/components/MobileMenu';
 import SiteFooter from '@/components/SiteFooter';
 import ToTop from '@/components/ToTop';
 import './badge.css';
+import { breadcrumbJsonLd } from '@/lib/siteConfig';
 
 export const metadata = {
   title: {
@@ -30,9 +31,15 @@ export const metadata = {
   }
 };
 
+const badgeJsonLd = breadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Badge Studio", path: "/badge" },
+]);
+
 export default function BadgePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(badgeJsonLd) }} />
       <SkipLink />
       <ScrollProgress />
       <SvgSprite />

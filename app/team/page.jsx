@@ -6,6 +6,7 @@ import MobileMenu from '@/components/MobileMenu';
 import SiteFooter from '@/components/SiteFooter';
 import ToTop from '@/components/ToTop';
 import './team.css';
+import { breadcrumbJsonLd } from '@/lib/siteConfig';
 
 export const metadata = {
   title: {
@@ -30,9 +31,15 @@ export const metadata = {
   }
 };
 
+const teamJsonLd = breadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "The Crew", path: "/team" },
+]);
+
 export default function TeamPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(teamJsonLd) }} />
       <SkipLink />
       <ScrollProgress />
       <SvgSprite />
