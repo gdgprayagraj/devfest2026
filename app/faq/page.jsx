@@ -58,7 +58,7 @@ const faqJsonLd = {
           name: "When and where is the event taking place?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Saturday, 19th December 2026, from 9:00 AM to 6:00 PM at North Central Zone Cultural Centre (NCZCC) Auditorium, Civil Lines, Prayagraj."
+            text: "Saturday, 19th December 2026, from 10:30 AM to 6:30 PM IST (check-in opens at 9:30 AM) at North Central Zone Cultural Centre (NCZCC) Auditorium, Civil Lines, Prayagraj."
           }
         },
         {
@@ -230,7 +230,7 @@ export default function FaqPage() {
                         {" "}North Central Zone Cultural Centre (NCZCC) Auditorium, Civil Lines, Prayagraj
                         <br />
                         <strong>Time:</strong>
-                        {" "}9:00 AM to 6:00 PM
+                        {" "}10:30 AM to 6:30 PM IST (Check-in starts 9:30 AM)
                       </p>
                     </div>
                   </div>
