@@ -3,6 +3,7 @@ import { registerLinkProps } from '@/lib/registration';
 const NAV = [
   { key: 'home', href: '/', label: 'Home' },
   { key: 'agenda', href: '/agenda', label: 'Agenda' },
+  { key: 'speakers', href: '/speakers', label: 'Speakers' },
   { key: 'team', href: '/team', label: 'The Crew' },
   { key: 'badge', href: '/badge', label: 'Badge Studio' },
   { key: 'venue', href: '/venue', label: 'Venue' },
@@ -10,7 +11,7 @@ const NAV = [
 ];
 
 /**
- * @param {{ current?: 'home' | 'agenda' | 'team' | 'badge' | 'venue' | 'faq' }} props
+ * @param {{ current?: 'home' | 'agenda' | 'speakers' | 'team' | 'badge' | 'venue' | 'faq' }} props
  *   `current` highlights the active nav link. On the home page, the brand and
  *   Register button jump to in-page anchors instead of reloading.
  */
