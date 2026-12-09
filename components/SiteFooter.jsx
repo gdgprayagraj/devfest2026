@@ -1,4 +1,5 @@
 import FooterGallery from '@/components/FooterGallery';
+import { GDG_CHAPTER_URL, GDG_EVENT_URL } from '@/lib/siteConfig';
 
 /**
  * @param {{ home?: boolean }} props
@@ -34,7 +35,8 @@ export default function SiteFooter({ home = false }) {
             <div className="footer__col">
               <span className="mono">Explore</span>
               <a href="/">Home</a>
-              <a href="/agenda">Agenda &amp; Speakers</a>
+              <a href="/agenda">Agenda</a>
+              <a href="/speakers">Speakers</a>
               <a href="/team">The Crew</a>
               <a href="/badge">Badge Studio</a>
             </div>
@@ -42,12 +44,12 @@ export default function SiteFooter({ home = false }) {
               <span className="mono">Practical</span>
               <a href="/venue">Venue</a>
               <a href="/faq">FAQ</a>
-              <a href="/agenda">Agenda</a>
+              <a href={GDG_EVENT_URL} rel="noopener noreferrer" target="_blank">GDG Event Page</a>
               <a href={section('register')}>Registration</a>
             </div>
             <div className="footer__col">
               <span className="mono">Community</span>
-              <a href="https://gdg.community.dev/gdg-prayagraj/" rel="noopener" target="_blank">GDG Prayagraj</a>
+              <a href={GDG_CHAPTER_URL} rel="noopener" target="_blank">GDG Prayagraj</a>
               <a href="https://developers.google.com/community-guidelines" rel="noopener" target="_blank">Code of conduct</a>
               <a href="https://www.instagram.com/gdg_prayagraj/" rel="noopener" target="_blank">Volunteer with us</a>
               <a href={section('partners')}>Partner with us</a>
