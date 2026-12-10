@@ -28,7 +28,7 @@ The website is a Next.js (App Router) app with focused, statically prerendered p
 
 2. **Agenda & Speakers (`/agenda` · `app/agenda/page.jsx`)**
    - Detailed conference timeline from 09:00 to 17:30 IST.
-   - Interactive track tabs (*All*, *Main stage*, *Workshops*, *Breakouts*) and confirmed Google Developer Expert (GDE) speaker profiles.
+   - Interactive track tabs (*All*, *Main stage*, *Workshops*, *Expo*) and confirmed Google Developer Expert (GDE) speaker profiles.
 
 3. **The Crew (`/team` · `app/team/page.jsx`)**
    - Verified 44-member GDG Prayagraj organizing body and crew.

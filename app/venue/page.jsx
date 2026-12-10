@@ -110,7 +110,7 @@ export default function VenuePage() {
                       </svg>
                       <span>
                         <b>Saturday, 19 December 2026</b>
-                        <small>Check-in 9:30 AM · Sessions 10:30 AM – 6:30 PM</small>
+                        <small>Check-in 10:00 AM · Sessions 10:00 AM – 5:30 PM</small>
                       </span>
                     </div>
                     <div>

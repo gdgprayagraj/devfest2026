@@ -43,8 +43,8 @@ const eventJsonLd = {
       name: "DevFest Prayagraj 2026",
       description: "A one-day community-led developer conference by GDG Prayagraj on agentic AI, Google Cloud, Android and the web, held at the Sangam city.",
       url: `${SITE_URL}/`,
-      startDate: "2026-12-19T10:30:00+05:30",
-      endDate: "2026-12-19T18:30:00+05:30",
+      startDate: "2026-12-19T10:00:00+05:30",
+      endDate: "2026-12-19T17:30:00+05:30",
       eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
       eventStatus: "https://schema.org/EventScheduled",
       image: `${SITE_URL}/assets/img/og.png`,
@@ -210,7 +210,7 @@ export default function HomePage() {
                   {" "}
                   <span>
                     <b>Sat, 19 Dec 2026</b>
-                    <small>10:30 AM onwards</small>
+                    <small>10:00 AM onwards</small>
                   </span>
                 </div>
                 <div className="meta-pill">
@@ -335,7 +335,7 @@ export default function HomePage() {
                 <span>Add to calendar</span>
               </button>
               {" "}
-              <span className="countdown-band__note">19.12.26 · 10:30 AM IST</span>
+              <span className="countdown-band__note">19.12.26 · 10:00 AM IST</span>
             </div>
           </div>
           <div className="countdown-band__halftone" aria-hidden="true" />
@@ -831,7 +831,7 @@ export default function HomePage() {
               {" "}
               <span>
                 <b>Saturday, 19 December 2026</b>
-                {" "}· 10:30 AM – 06:30 PM IST (Check-in 9:30 AM)
+                {" "}· 10:00 AM – 05:30 PM IST (Check-in 10:00 AM)
               </span>
             </div>
             <div className="cal-modal__event-row">
@@ -848,7 +848,7 @@ export default function HomePage() {
           </div>
           <div className="cal-modal__providers">
             {/* Google Calendar */}
-            <a className="cal-provider-btn cal-provider-btn--featured" id="calGcalLink" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=DevFest+Prayagraj+2026&dates=20261219T050000Z/20261219T130000Z&details=DevFest+Prayagraj+2026+by+GDG+Prayagraj+%E2%80%94+Where+Ideas+Find+Their+Confluence.+Website%3A+https%3A%2F%2Fdevfest.gdgprayagraj.com%2F&location=North+Central+Zone+Cultural+Centre+(NCZCC)%2C+14+CSP+Singh+Marg%2C+Civil+Lines%2C+Prayagraj%2C+Uttar+Pradesh+211001" target="_blank" rel="noopener noreferrer">
+            <a className="cal-provider-btn cal-provider-btn--featured" id="calGcalLink" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=DevFest+Prayagraj+2026&dates=20261219T043000Z/20261219T120000Z&details=DevFest+Prayagraj+2026+by+GDG+Prayagraj+%E2%80%94+Where+Ideas+Find+Their+Confluence.+Website%3A+https%3A%2F%2Fdevfest.gdgprayagraj.com%2F&location=North+Central+Zone+Cultural+Centre+(NCZCC)%2C+14+CSP+Singh+Marg%2C+Civil+Lines%2C+Prayagraj%2C+Uttar+Pradesh+211001" target="_blank" rel="noopener noreferrer">
               <span className="cal-icon">
                 <svg viewBox="0 0 24 24" width="22" height="22">
                   <path fill="#FFF" d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
@@ -868,7 +868,7 @@ export default function HomePage() {
               <span>Apple Calendar</span>
             </button>
             {/* Outlook Web */}
-            <a className="cal-provider-btn" href="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-19T05:00:00Z&enddt=2026-12-19T13:00:00Z&subject=DevFest+Prayagraj+2026&body=DevFest+Prayagraj+2026+by+GDG+Prayagraj.+Website%3A+https%3A%2F%2Fdevfest.gdgprayagraj.com%2F&location=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
+            <a className="cal-provider-btn" href="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-19T04:30:00Z&enddt=2026-12-19T12:00:00Z&subject=DevFest+Prayagraj+2026&body=DevFest+Prayagraj+2026+by+GDG+Prayagraj.+Website%3A+https%3A%2F%2Fdevfest.gdgprayagraj.com%2F&location=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
               <span className="cal-icon">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="#0078D4">
                   <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z" />
@@ -890,7 +890,7 @@ export default function HomePage() {
               <span>Download .ics</span>
             </button>
             {/* Yahoo Calendar */}
-            <a className="cal-provider-btn" href="https://calendar.yahoo.com/?v=60&view=d&type=20&title=DevFest+Prayagraj+2026&st=20261219T050000Z&et=20261219T130000Z&desc=DevFest+Prayagraj+2026+by+GDG+Prayagraj&in_loc=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
+            <a className="cal-provider-btn" href="https://calendar.yahoo.com/?v=60&view=d&type=20&title=DevFest+Prayagraj+2026&st=20261219T043000Z&et=20261219T120000Z&desc=DevFest+Prayagraj+2026+by+GDG+Prayagraj&in_loc=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
               <span className="cal-icon">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="#6001D2">
                   <circle cx="12" cy="12" r="10" />
@@ -900,7 +900,7 @@ export default function HomePage() {
               <span>Yahoo Calendar</span>
             </a>
             {/* Microsoft 365 */}
-            <a className="cal-provider-btn" href="https://outlook.office.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-19T05:00:00Z&enddt=2026-12-19T13:00:00Z&subject=DevFest+Prayagraj+2026&body=DevFest+Prayagraj+2026+by+GDG+Prayagraj&location=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
+            <a className="cal-provider-btn" href="https://outlook.office.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-19T04:30:00Z&enddt=2026-12-19T12:00:00Z&subject=DevFest+Prayagraj+2026&body=DevFest+Prayagraj+2026+by+GDG+Prayagraj&location=NCZCC+Prayagraj" target="_blank" rel="noopener noreferrer">
               <span className="cal-icon">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="#EA3E23">
                   <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />

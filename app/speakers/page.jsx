@@ -93,7 +93,7 @@ export default function SpeakersPage() {
             </a>
             <div>
               <span className="speakers-tag mono">
-                SATURDAY · 19 DECEMBER 2026 · 10:30 AM – 6:30 PM IST · NCZCC
+                SATURDAY · 19 DECEMBER 2026 · 10:00 AM – 5:30 PM IST · NCZCC
               </span>
             </div>
             <h1 className="section-title">

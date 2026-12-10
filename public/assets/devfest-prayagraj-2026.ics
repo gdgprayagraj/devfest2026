@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
 UID:devfest-prayagraj-2026@gdgprayagraj.com
 DTSTAMP:20261121T110000Z
-DTSTART:20261219T050000Z
-DTEND:20261219T130000Z
+DTSTART:20261219T043000Z
+DTEND:20261219T120000Z
 SUMMARY:DevFest Prayagraj 2026
-DESCRIPTION:DevFest Prayagraj 2026 by GDG Prayagraj — Where Ideas Find Their Confluence.\n10:30 AM – 6:30 PM IST (Check-in starts 9:30 AM).\n\nWebsite: https://devfest.gdgprayagraj.com/\nEvent Page: https://gdg.community.dev/e/mbsctf/\nRegistration: https://konfhub.com/devfest-prayagraj
+DESCRIPTION:DevFest Prayagraj 2026 by GDG Prayagraj — Where Ideas Find Their Confluence.\n10:00 AM – 5:30 PM IST (Check-in starts 10:00 AM).\n\nWebsite: https://devfest.gdgprayagraj.com/\nEvent Page: https://gdg.community.dev/e/mbsctf/\nRegistration: https://konfhub.com/devfest-prayagraj
 LOCATION:North Central Zone Cultural Centre (NCZCC), 14 CSP Singh Marg, Civil Lines, Prayagraj, Uttar Pradesh 211001
 URL:https://devfest.gdgprayagraj.com/
 STATUS:CONFIRMED
