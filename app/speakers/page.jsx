@@ -100,7 +100,7 @@ export default function SpeakersPage() {
               Voices on the <em>Stage.</em>
             </h1>
             <p className="section-intro" style={{ maxWidth: '700px', margin: '0 auto' }}>
-              Google Developer Experts, product leaders, and builders converging in Prayagraj for talks on Gemini, Firebase, Cloud AI, Android, and Web.
+              Google Developer Experts, product leaders, and builders converging in Prayagraj for talks on Gemini, Flutter, Firebase, Cloud AI, Android, and Web.
             </p>
             <div className="speakers-themes" aria-label="Event key themes">
               {KEY_THEMES.map((theme) => (
