@@ -521,35 +521,6 @@ export default function TeamPage() {
                 <h3>Harshit Bind</h3>
                 <p className="person__role">{"Logistics & Management"}</p>
               </article>
-              <article className="person person--red tilt" data-dept="logistics-and-management" data-hi="Logistics!" data-reveal="" style={{ "--d": "50ms" }}>
-                <div className="person__avatar">
-                  <img alt="Sakshi Rai" className="person__img" height="104" loading="lazy" src="/assets/team/sakshi_rai.jpg" width="104" />
-                  <div aria-hidden="true" className="person__ring" />
-                  <span aria-hidden="true" className="person__check">
-                    <svg className="ic">
-                      <use href="#i-check" />
-                    </svg>
-                  </span>
-                </div>
-                <h3>Sakshi Rai</h3>
-                <p className="person__role">{"Logistics & Management"}</p>
-              </article>
-              <article className="person person--blue tilt" data-dept="logistics-and-management" data-hi="Operations!" data-reveal="" style={{ "--d": "100ms" }}>
-                <div className="person__avatar">
-                  <svg aria-hidden="true" className="av" viewBox="0 0 100 100">
-                    <use href="#av-base" />
-                    <use href="#av-h1" />
-                  </svg>
-                  <div aria-hidden="true" className="person__ring" />
-                  <span aria-hidden="true" className="person__check">
-                    <svg className="ic">
-                      <use href="#i-check" />
-                    </svg>
-                  </span>
-                </div>
-                <h3>Sankalp Bansal</h3>
-                <p className="person__role">{"Logistics & Management"}</p>
-              </article>
               <article className="person person--green tilt" data-dept="logistics-and-management" data-hi="Management!" data-reveal="" style={{ "--d": "150ms" }}>
                 <div className="person__avatar">
                   <svg aria-hidden="true" className="av" viewBox="0 0 100 100">
