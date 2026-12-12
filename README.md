@@ -31,7 +31,7 @@ The website is a Next.js (App Router) app with focused, statically prerendered p
    - Interactive track tabs (*All*, *Main stage*, *Workshops*, *Expo*) and confirmed Google Developer Expert (GDE) speaker profiles.
 
 3. **The Crew (`/team` · `app/team/page.jsx`)**
-   - Verified 44-member GDG Prayagraj organizing body and crew.
+   - Verified 39-member GDG Prayagraj organizing body and crew.
    - Instant department filter tabs (*Tech Team*, *Design & Media*, *Logistics & Management*, *Social Media & PR*, *Hosting*, *Photography*).
    - Optimized high-resolution portrait avatars with Google color borders and hover animations.
 
