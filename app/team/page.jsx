@@ -563,32 +563,6 @@ export default function TeamPage() {
                 <h3>Shivaansh Singh</h3>
                 <p className="person__role">{"Hosting & Emcee"}</p>
               </article>
-              <article className="person person--yellow tilt" data-dept="hosting" data-hi="Emcee!" data-reveal="" style={{ "--d": "100ms" }}>
-                <div className="person__avatar">
-                  <img alt="Mahin Farooqui" className="person__img" height="104" loading="lazy" src="/assets/team/mahin_farooqui.jpg" width="104" />
-                  <div aria-hidden="true" className="person__ring" />
-                  <span aria-hidden="true" className="person__check">
-                    <svg className="ic">
-                      <use href="#i-check" />
-                    </svg>
-                  </span>
-                </div>
-                <h3>Mahin Farooqui</h3>
-                <p className="person__role">{"Hosting & Emcee"}</p>
-              </article>
-              <article className="person person--red tilt" data-dept="hosting" data-hi="Anchor!" data-reveal="" style={{ "--d": "150ms" }}>
-                <div className="person__avatar">
-                  <img alt="Sakshi Pandey" className="person__img" height="104" loading="lazy" src="/assets/team/sakshi_pandey.jpg" width="104" />
-                  <div aria-hidden="true" className="person__ring" />
-                  <span aria-hidden="true" className="person__check">
-                    <svg className="ic">
-                      <use href="#i-check" />
-                    </svg>
-                  </span>
-                </div>
-                <h3>Sakshi Pandey</h3>
-                <p className="person__role">{"Hosting & Emcee"}</p>
-              </article>
               <article className="person person--blue tilt" data-dept="hosting" data-hi="Welcome All!" data-reveal="" style={{ "--d": "200ms" }}>
                 <div className="person__avatar">
                   <img alt="Shubhangi Shukla" className="person__img" height="104" loading="lazy" src="/assets/team/shubhangi_shukla.jpg" width="104" />
