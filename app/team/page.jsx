@@ -77,19 +77,19 @@ export default function TeamPage() {
             </div>
             <div className="team-filters-wrap">
               <div aria-label="Filter team by department" className="tabs" role="tablist">
-                <button className="tab is-active" data-filter="all">All (44)</button>
+                <button className="tab is-active" data-filter="all">All (39)</button>
                 {" "}
                 <button className="tab" data-filter="tech-team">Tech Team (6)</button>
                 {" "}
                 <button className="tab" data-filter="design-and-media">{"Design & Media (7)"}</button>
                 {" "}
-                <button className="tab" data-filter="logistics-and-management">{"Logistics & Management (17)"}</button>
+                <button className="tab" data-filter="logistics-and-management">{"Logistics & Management (15)"}</button>
                 {" "}
                 <button className="tab" data-filter="social-media-and-pr">{"Social Media & PR (3)"}</button>
                 {" "}
-                <button className="tab" data-filter="hosting">Hosting (5)</button>
+                <button className="tab" data-filter="hosting">Hosting (3)</button>
                 {" "}
-                <button className="tab" data-filter="photography">Photography (4)</button>
+                <button className="tab" data-filter="photography">Photography (3)</button>
               </div>
             </div>
           </div>
