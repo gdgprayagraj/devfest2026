@@ -176,8 +176,8 @@ export default function AgendaPage() {
                 <div className="agenda-item__dot agenda-item__dot--red" />
                 <div className="agenda-item__main">
                   <span className="agenda-item__kind">Parallel Workshop · 13:30–14:30</span>
-                  <h3>{"On-Device AI: Building Intelligent Applications with Gemini Nano & Google AI Edge — Pankaj Rai"}</h3>
-                  <p>Pankaj Rai, Google Developer Expert and US Patent Holder, on shipping intelligent AI experiences on-device.</p>
+                  <h3>{"Flutter, Maps & Mobile Open Source — Zaid Sayyed"}</h3>
+                  <p>Zaid Sayyed, Software Engineer at Lekya Logistics and Wikimedia Open Source Contributor, on building responsive Flutter experiences.</p>
                 </div>
                 <div className="agenda-item__room">AUDI</div>
               </article>
