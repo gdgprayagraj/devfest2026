@@ -592,22 +592,6 @@ export default function TeamPage() {
                 <h3>Vedanshi Singh</h3>
                 <p className="person__role">{"Hosting & Emcee"}</p>
               </article>
-              <article className="person person--yellow tilt" data-dept="photography" data-hi="Lens Focus!" data-reveal="" style={{ "--d": "0ms" }}>
-                <div className="person__avatar">
-                  <svg aria-hidden="true" className="av" viewBox="0 0 100 100">
-                    <use href="#av-base" />
-                    <use href="#av-h3" />
-                  </svg>
-                  <div aria-hidden="true" className="person__ring" />
-                  <span aria-hidden="true" className="person__check">
-                    <svg className="ic">
-                      <use href="#i-check" />
-                    </svg>
-                  </span>
-                </div>
-                <h3>Prakhar Rai</h3>
-                <p className="person__role">Photography</p>
-              </article>
               <article className="person person--red tilt" data-dept="photography" data-hi="Capturing!" data-reveal="" style={{ "--d": "50ms" }}>
                 <div className="person__avatar">
                   <svg aria-hidden="true" className="av" viewBox="0 0 100 100">
