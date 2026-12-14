@@ -5,6 +5,7 @@ import SkipLink from '@/components/SkipLink';
 import BoatPreloader from '@/components/BoatPreloader';
 import RibbonMarquee from '@/components/RibbonMarquee';
 import CollegePartners from '@/components/CollegePartners';
+import Sponsors from '@/components/Sponsors';
 import ScrollProgress from '@/components/ScrollProgress';
 import SvgSprite from '@/components/SvgSprite';
 import SiteHeader from '@/components/SiteHeader';
@@ -726,6 +727,7 @@ export default function HomePage() {
                 </a>
               </article>
             </div>
+            <Sponsors />
             <CollegePartners />
           </div>
         </section>
